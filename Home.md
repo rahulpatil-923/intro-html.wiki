@@ -4,5 +4,5 @@ Welcome to the intro-html wiki!
 # love you zindagi 
 # ****every  thing in life happens for a reason 
 
-some times god decides your journey
+## some times god decides your journey
 

@@ -1,4 +1,9 @@
 Welcome to the intro-html wiki!
-#rahul patil 
+## rahul patil 
 ## im student of IT department 
-# lovre you zindagi 
+# love you zindagi 
+
+###every  thing in life happens for a reason 
+
+some times god decides your journey
+
